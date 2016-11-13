@@ -23,7 +23,7 @@ Cookie.js - it's a little framework, which has been created to work with cookie
 
     //To get cookie-value you can use
     cookie.get(name);
-    //but its only work with cookie, which been added with cookie.add();
+    //but its only work with cookie, which has been added with cookie.add();
 
 
 
