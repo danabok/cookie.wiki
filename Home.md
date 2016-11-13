@@ -1,1 +1,1 @@
-Welcome to the cookie wiki!
+                                         # Welcome! || Добро Пожаловать!
